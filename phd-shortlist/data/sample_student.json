@@ -1,0 +1,75 @@
+{
+  "student_id": "AMB_2025_001",
+  "name": "Priya Nair",
+  "email": "priya.nair@example.com",
+  "education": [
+    {
+      "degree": "M.Tech",
+      "field": "Biomedical Engineering",
+      "institution": "IIT Bombay",
+      "country": "India",
+      "year": 2024,
+      "gpa": "8.9/10",
+      "thesis": "Deep learning-based segmentation of retinal OCT images for early glaucoma detection"
+    },
+    {
+      "degree": "B.E.",
+      "field": "Electronics and Communication Engineering",
+      "institution": "NIT Trichy",
+      "country": "India",
+      "year": 2022,
+      "gpa": "9.1/10"
+    }
+  ],
+  "skills": [
+    "Python", "PyTorch", "TensorFlow", "MATLAB", "R",
+    "Medical image analysis", "Convolutional neural networks",
+    "Transformer architectures", "Retinal imaging", "OCT analysis",
+    "Statistical analysis", "Linux", "Git"
+  ],
+  "projects": [
+    {
+      "title": "Glaucoma Detection via Self-Supervised Learning on OCT Volumes",
+      "description": "Developed a self-supervised contrastive learning framework for retinal layer segmentation in 3D OCT stacks. Achieved 94.2% Dice score on REFUGE2 benchmark.",
+      "year": 2024
+    },
+    {
+      "title": "Federated Learning for Diabetic Retinopathy Screening",
+      "description": "Implemented federated averaging across 5 simulated hospital nodes for privacy-preserving DR grading. Maintained within 2% of centralised baseline.",
+      "year": 2023
+    },
+    {
+      "title": "Multimodal Fundus + OCT Fusion for AMD Classification",
+      "description": "Cross-attention fusion network combining fundus photographs and OCT B-scans for age-related macular degeneration staging.",
+      "year": 2023
+    }
+  ],
+  "publications": [
+    {
+      "title": "Self-supervised contrastive learning for retinal OCT layer segmentation with limited annotations",
+      "venue": "MICCAI 2024",
+      "year": 2024,
+      "role": "First author"
+    },
+    {
+      "title": "Federated learning approaches for diabetic retinopathy screening: a comparative study",
+      "venue": "Medical Image Analysis (under review)",
+      "year": 2024,
+      "role": "Co-first author"
+    }
+  ],
+  "research_interests": [
+    "Medical image analysis and segmentation",
+    "Ophthalmic AI / retinal imaging",
+    "Self-supervised and semi-supervised learning for healthcare",
+    "Federated learning and privacy-preserving ML in clinical settings",
+    "Foundation models for medical imaging"
+  ],
+  "target_countries": ["USA", "Canada", "UK", "Australia"],
+  "target_intake": {
+    "semester": "Fall",
+    "year": 2025
+  },
+  "intro_call_summary": "Priya is very strong technically — MICCAI pub at M.Tech level is rare. She wants to stay in ophthalmic AI but is also open to broader medical image analysis if the lab is well-funded. She explicitly does NOT want computational neuroscience or genomics. Prefers labs with active clinical collaborations. Open to industry-affiliated labs (e.g., Google Health, DeepMind collaborations). Budget-conscious: needs funded positions only. Has approached 2 profs already with no reply.",
+  "resume_text": "Priya Nair | priya.nair@example.com | IIT Bombay\n\nEDUCATION\nM.Tech Biomedical Engineering, IIT Bombay, 2022-2024, CGPA 8.9/10\nThesis: Deep learning-based segmentation of retinal OCT images for early glaucoma detection\nAdvisor: Prof. Amit Sethi\n\nB.E. Electronics & Communication, NIT Trichy, 2018-2022, CGPA 9.1/10\n\nPUBLICATIONS\n[1] Nair P., et al. Self-supervised contrastive learning for retinal OCT layer segmentation. MICCAI 2024.\n[2] Nair P.*, Kumar R.* et al. Federated learning for diabetic retinopathy screening. MedIA (under review).\n\nSKILLS\nDeep Learning: PyTorch, TensorFlow, JAX\nMedical Imaging: ITK, SimpleITK, MONAI framework\nLanguages: Python, MATLAB, R, C++\nTools: Git, Docker, Slurm (HPC), W&B\n\nAWARDS\nInstitute Merit Scholarship, IIT Bombay (2022-2024)\nBest Poster Award, BMESI Annual Conference 2023"
+}

@@ -1,0 +1,22 @@
+student_id,supervisor_id,institution,area,sent_at,outcome
+AMB_2025_001,A5000387520,Duke University,retinal OCT segmentation,2025-02-01,POSITIVE_REPLY
+AMB_2025_001,A5003388920,University of Toronto,self-supervised learning medical imaging,2025-02-01,INTERVIEW
+AMB_2025_001,A5030483510,Stanford University,federated learning clinical AI,2025-02-01,NO_REPLY
+AMB_2025_001,A5008177820,UNSW,retinal segmentation glaucoma AI,2025-02-01,REJECT
+AMB_2025_001,A5010283010,University of Manchester,medical image analysis,2025-02-01,NO_REPLY
+AMB_2025_001,A5024383720,University College London,medical imaging AI,2025-02-01,POSITIVE_REPLY
+AMB_2025_001,A5028183120,Johns Hopkins University,medical image segmentation,2025-02-01,NO_REPLY
+AMB_2025_001,A5038083910,King's College London,federated learning medical AI,2025-02-01,OUT_OF_OFFICE
+AMB_2025_001,A5041284010,King's College London,medical image computing,2025-02-01,NO_REPLY
+AMB_2025_001,A5046484210,University of Amsterdam,retinal vessel analysis,2025-02-01,WRONG_PERSON
+AMB_2025_002,A5000387520,Duke University,retinal OCT segmentation,2025-02-15,ADMIT
+AMB_2025_002,A5003388920,University of Toronto,self-supervised learning,2025-02-15,POSITIVE_REPLY
+AMB_2025_002,A5054484510,University of Sydney,glaucoma AI,2025-02-15,WRONG_PERSON
+AMB_2025_002,A5067684910,King's College London,federated learning,2025-02-15,INTERVIEW
+AMB_2025_002,A5096385810,Northwestern University,self-supervised medical imaging,2025-02-15,NO_REPLY
+AMB_2025_002,A5109586210,University of British Columbia,federated learning,2025-02-15,BOUNCE
+AMB_2025_003,A5041284010,King's College London,medical image computing,2025-03-01,NO_REPLY
+AMB_2025_003,A5064384810,King's College London,medical image registration,2025-03-01,POSITIVE_REPLY
+AMB_2025_003,A5067684910,King's College London,foundation models,2025-03-01,NOT_RECRUITING
+AMB_2025_003,A5028183120,Johns Hopkins University,medical segmentation,2025-03-01,REJECT
+AMB_2025_003,A5046484210,University of Amsterdam,retinal analysis,2025-03-01,WRONG_PERSON

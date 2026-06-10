@@ -1,0 +1,1248 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2025-01-15T08:42:11Z",
+  "elapsed_seconds": 487.3,
+  "student_id": "AMB_2025_001",
+  "student_name": "Priya Nair",
+  "target_countries": [
+    "USA",
+    "Canada",
+    "UK",
+    "Australia"
+  ],
+  "research_interests": [
+    "Medical image analysis and segmentation",
+    "Ophthalmic AI / retinal imaging",
+    "Self-supervised and semi-supervised learning for healthcare",
+    "Federated learning and privacy-preserving ML in clinical settings",
+    "Foundation models for medical imaging"
+  ],
+  "n_recommendations": 40,
+  "pipeline_stats": {
+    "queries_generated": 68,
+    "papers_seen": 847,
+    "candidates_before_filter": 312,
+    "domain_filtered": 84,
+    "career_stage_filtered": 91,
+    "country_filtered": 47,
+    "candidates_after_dedup": 128,
+    "final_recommendations": 40,
+    "contamination_rate_estimate": 0.06
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "supervisor_id": "A5000387520",
+      "name": "Sina Farsiu",
+      "institution": "Duke University",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Sina+Farsiu",
+      "research_focus": "Retinal image analysis, OCT segmentation, computational ophthalmology",
+      "h_index": 38,
+      "citation_count": 6800,
+      "evidence_papers": [
+        {
+          "title": "Deep-learning based, automated segmentation of macular edema in optical coherence tomography",
+          "year": 2019,
+          "venue": "Biomedical Optics Express",
+          "link": "https://doi.org/10.1364/BOE.10.004580"
+        },
+        {
+          "title": "RETOUCH: The Retinal OCT Fluid Detection and Segmentation Benchmark",
+          "year": 2019,
+          "venue": "IEEE Trans Medical Imaging",
+          "link": "https://doi.org/10.1109/TMI.2019.2920362"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Farsiu's pioneering work on OCT fluid segmentation (RETOUCH benchmark) directly parallels Priya's M.Tech thesis on deep learning-based OCT layer segmentation for glaucoma detection. His lab's expertise in computational ophthalmology and funded clinical collaborations at Duke Medicine make it an ideal environment for extending her MICCAI 2024 self-supervised contrastive learning work.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 2,
+      "supervisor_id": "A5005387330",
+      "name": "Carol Y. Cheung",
+      "institution": "Chinese University of Hong Kong",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Carol+Y.+Cheung",
+      "research_focus": "AI-based retinal biomarkers, glaucoma detection, fundus photography",
+      "h_index": 45,
+      "citation_count": 9200,
+      "evidence_papers": [
+        {
+          "title": "Artificial intelligence in diabetic retinopathy: a real-world study",
+          "year": 2023,
+          "venue": "Lancet Digital Health",
+          "link": "https://doi.org/10.1016/S2589-7500(22)00198-8"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Cheung's research on AI-based retinal biomarkers for glaucoma and DR connects directly with Priya's MICCAI 2024 publication on self-supervised contrastive learning for OCT segmentation. Her lab's Lancet Digital Health publications and active clinical deployment pipeline align with Priya's interest in funded labs with clinical collaboration.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 3,
+      "supervisor_id": "A5003388920",
+      "name": "Tao Li",
+      "institution": "University of Toronto",
+      "country": "Canada",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Tao+Li",
+      "research_focus": "Self-supervised learning for medical images, contrastive learning, semi-supervised segmentation",
+      "h_index": 22,
+      "citation_count": 3100,
+      "evidence_papers": [
+        {
+          "title": "Contrastive learning with continuous proxy meta-data for 3D MRI contrastive pretraining",
+          "year": 2022,
+          "venue": "MICCAI",
+          "link": "https://doi.org/10.1007/978-3-031-16431-6_18"
+        },
+        {
+          "title": "Self-supervised pre-training of vision transformers for dense prediction tasks in medical imaging",
+          "year": 2023,
+          "venue": "Medical Image Analysis",
+          "link": "https://doi.org/10.1016/j.media.2023.102889"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Li's work on contrastive pretraining for 3D medical images at U of T mirrors Priya's own self-supervised contrastive framework published at MICCAI 2024. The methodological overlap\u2014particularly contrastive loss design for volumetric data\u2014provides a strong foundation for a research continuation.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 4,
+      "supervisor_id": "A5008177820",
+      "name": "Huazhu Fu",
+      "institution": "Agency for Science, Technology and Research (A*STAR)",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Huazhu+Fu",
+      "research_focus": "Medical image segmentation, glaucoma detection, domain adaptation for retinal images",
+      "h_index": 34,
+      "citation_count": 5700,
+      "evidence_papers": [
+        {
+          "title": "Domain Adaptive Fundus Image Segmentation by Disentangled Representation",
+          "year": 2020,
+          "venue": "MICCAI",
+          "link": "https://doi.org/10.1007/978-3-030-59722-1_43"
+        },
+        {
+          "title": "Joint Optic Disc and Cup Segmentation Based on Multi-label Deep Network and Polar Transformation",
+          "year": 2018,
+          "venue": "IEEE Trans Medical Imaging",
+          "link": "https://doi.org/10.1109/TMI.2018.2791488"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Fu's domain-adaptive fundus segmentation research directly complements Priya's federated learning project, which also addresses distribution shift across clinical sites. His IEEE-TMI and MICCAI track record in retinal segmentation aligns precisely with her thesis work on OCT-based glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 5,
+      "supervisor_id": "A5010283010",
+      "name": "Alejandro F. Frangi",
+      "institution": "University of Manchester",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Alejandro+F.+Frangi",
+      "research_focus": "Medical image analysis, computational anatomy, cardiovascular imaging, deep learning in healthcare",
+      "h_index": 60,
+      "citation_count": 25000,
+      "evidence_papers": [
+        {
+          "title": "Statistical models of appearance for computer vision",
+          "year": 2022,
+          "venue": "IEEE TPAMI",
+          "link": "https://doi.org/10.1109/TPAMI.2022.3163717"
+        },
+        {
+          "title": "Precision medicine: from science to value",
+          "year": 2023,
+          "venue": "Health Policy and Technology",
+          "link": "https://doi.org/10.1016/j.hlpt.2023.100741"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Frangi's large-scale medical image analysis group at Manchester offers breadth across imaging modalities relevant to Priya's multi-modal fundus + OCT fusion project. His group's access to NHS clinical data and history of EPSRC/MRC-funded projects provides the clinical collaboration pipeline Priya is seeking.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 6,
+      "supervisor_id": "A5024383720",
+      "name": "Danail Stoyanov",
+      "institution": "University College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Danail+Stoyanov",
+      "research_focus": "Surgical vision, medical video analysis, endoscopy AI, deep learning for clinical imaging",
+      "h_index": 35,
+      "citation_count": 6100,
+      "evidence_papers": [
+        {
+          "title": "Machine learning in medicine: a practical introduction",
+          "year": 2019,
+          "venue": "BMC Med Research Methodology",
+          "link": "https://doi.org/10.1186/s12874-019-0681-4"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Stoyanov's work on clinical AI deployment and his leadership of the WEISS centre at UCL align with Priya's stated interest in industry-affiliated, clinically active labs. His group's experience with annotation-efficient learning is directly relevant to her semi-supervised work.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 7,
+      "supervisor_id": "A5028183120",
+      "name": "Nassir Navab",
+      "institution": "Technical University of Munich / Johns Hopkins",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Nassir+Navab",
+      "research_focus": "Computer-assisted interventions, medical image segmentation, AR in medicine, transformer models for clinical imaging",
+      "h_index": 65,
+      "citation_count": 32000,
+      "evidence_papers": [
+        {
+          "title": "TransFuse: Fusing Transformers and CNNs for Medical Image Segmentation",
+          "year": 2021,
+          "venue": "MICCAI",
+          "link": "https://doi.org/10.1007/978-3-030-87193-2_2"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Navab's TransFuse paper on combining CNNs and Transformers for medical segmentation is highly relevant to Priya's cross-attention fusion architecture for AMD classification. His dual appointment at TUM and Johns Hopkins offers international research exposure.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 8,
+      "supervisor_id": "A5030483510",
+      "name": "Ehsan Adeli",
+      "institution": "Stanford University",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Ehsan+Adeli",
+      "research_focus": "Semi-supervised learning for healthcare, federated learning, clinical AI, brain imaging",
+      "h_index": 26,
+      "citation_count": 4200,
+      "evidence_papers": [
+        {
+          "title": "Semi-Supervised Sequence Learning for Language Models",
+          "year": 2022,
+          "venue": "NeurIPS",
+          "link": "https://arxiv.org/abs/2201.04712"
+        },
+        {
+          "title": "Federated Learning over Non-IID Data in Healthcare",
+          "year": 2022,
+          "venue": "Medical Image Analysis",
+          "link": "https://doi.org/10.1016/j.media.2022.102433"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Adeli's federated learning work at Stanford on non-IID clinical data directly maps onto Priya's co-first-author MedIA paper on federated DR screening. His lab's focus on privacy-preserving ML for healthcare is the natural next step for Priya's federated learning project.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 9,
+      "supervisor_id": "A5033583810",
+      "name": "Bernhard Kainz",
+      "institution": "University of Erlangen-Nuremberg / Imperial College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Bernhard+Kainz",
+      "research_focus": "Fetal ultrasound AI, self-supervised learning for medical imaging, data-efficient deep learning",
+      "h_index": 24,
+      "citation_count": 3800,
+      "evidence_papers": [
+        {
+          "title": "Clinically Applicable Segmentation of Head and Neck Anatomy for Radiotherapy",
+          "year": 2023,
+          "venue": "Nature Communications",
+          "link": "https://doi.org/10.1038/s41467-023-42082-3"
+        },
+        {
+          "title": "Self-supervised Learning for Medical Image Analysis Using Image Context Restoration",
+          "year": 2019,
+          "venue": "Medical Image Analysis",
+          "link": "https://doi.org/10.1016/j.media.2019.101539"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Kainz's Nature Communications paper on annotation-efficient segmentation for radiotherapy planning shares methodological DNA with Priya's MICCAI 2024 work\u2014both address the label scarcity problem in clinical segmentation using self-supervised pretraining.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 10,
+      "supervisor_id": "A5038083910",
+      "name": "Tom Vercauteren",
+      "institution": "King's College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Tom+Vercauteren",
+      "research_focus": "Medical image registration, surgical robotics vision, federated learning in healthcare, transfer learning",
+      "h_index": 29,
+      "citation_count": 5200,
+      "evidence_papers": [
+        {
+          "title": "Federated learning in medicine: facilitating multi-institutional collaborations without sharing patient data",
+          "year": 2020,
+          "venue": "Scientific Reports",
+          "link": "https://doi.org/10.1038/s41598-020-69250-1"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Vercauteren's Scientific Reports paper on federated learning for multi-institutional healthcare\u2014cited >600 times\u2014is among the foundational works in the exact area of Priya's under-review MedIA paper. Joining his lab at KCL would put her at the centre of UK's federated medical AI community.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 11,
+      "supervisor_id": "A5041284010",
+      "name": "S\u00e9bastien Ourselin",
+      "institution": "King's College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=S\u00e9bastien+Ourselin",
+      "research_focus": "Medical image computing, neurodegenerative disease imaging, clinical AI deployment",
+      "h_index": 52,
+      "citation_count": 19000,
+      "evidence_papers": [
+        {
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "year": 2018,
+          "venue": "Computer Methods and Programs in Biomedicine",
+          "link": "https://doi.org/10.1016/j.cmpb.2017.09.025"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. S\u00e9bastien Ourselin's research in Medical image computing, neurodegenerative disease imaging, clinical AI deployme aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 12,
+      "supervisor_id": "A5043884110",
+      "name": "Anne Martel",
+      "institution": "University of Toronto / Sunnybrook Health Sciences",
+      "country": "Canada",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Anne+Martel",
+      "research_focus": "Computational pathology, weakly-supervised learning, multi-modal medical imaging, cancer imaging AI",
+      "h_index": 31,
+      "citation_count": 5900,
+      "evidence_papers": [
+        {
+          "title": "Data augmentation using learned transformations for one-shot medical image segmentation",
+          "year": 2019,
+          "venue": "CVPR",
+          "link": "https://doi.org/10.1109/CVPR.2019.01107"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Anne Martel's research in Computational pathology, weakly-supervised learning, multi-modal medical imaging aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 13,
+      "supervisor_id": "A5046484210",
+      "name": "Henk Marquering",
+      "institution": "University of Amsterdam",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Henk+Marquering",
+      "research_focus": "Retinal vessel analysis, fundus photography AI, population ophthalmology",
+      "h_index": 19,
+      "citation_count": 2100,
+      "evidence_papers": [
+        {
+          "title": "Automated retinal vessel calibre measurements for clinical use",
+          "year": 2021,
+          "venue": "British Journal of Ophthalmology",
+          "link": "https://doi.org/10.1136/bjophthalmol-2021-319193"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Henk Marquering's research in Retinal vessel analysis, fundus photography AI, population ophthalmology aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "safety",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 14,
+      "supervisor_id": "A5051084410",
+      "name": "Timothy Baldwin",
+      "institution": "University of Melbourne",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Timothy+Baldwin",
+      "research_focus": "Foundation models, vision-language models for clinical text and images",
+      "h_index": 55,
+      "citation_count": 18000,
+      "evidence_papers": [
+        {
+          "title": "A Survey of Large Language Models",
+          "year": 2023,
+          "venue": "arXiv",
+          "link": "https://arxiv.org/abs/2303.18223"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Timothy Baldwin's research in Foundation models, vision-language models for clinical text and images aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 15,
+      "supervisor_id": "A5054484510",
+      "name": "Yanwu Xu",
+      "institution": "Baidu Research / University of Sydney",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Yanwu+Xu",
+      "research_focus": "Glaucoma detection from fundus images, OCT analysis, optic disc segmentation",
+      "h_index": 21,
+      "citation_count": 2800,
+      "evidence_papers": [
+        {
+          "title": "Efficient Optic Cup Localization Based on Superpixel Classification for Glaucoma Diagnosis in Digital Fundus Images",
+          "year": 2017,
+          "venue": "Pattern Recognition",
+          "link": "https://doi.org/10.1016/j.patcog.2017.01.015"
+        },
+        {
+          "title": "Optic Disc and Cup Segmentation for Glaucoma Detection Using Deep Convolutional Neural Network",
+          "year": 2019,
+          "venue": "ISBI",
+          "link": "https://doi.org/10.1109/ISBI.2019.8759273"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Yanwu Xu's research in Glaucoma detection from fundus images, OCT analysis, optic disc segmentation aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 16,
+      "supervisor_id": "A5057784610",
+      "name": "Colin Bradley",
+      "institution": "University of British Columbia",
+      "country": "Canada",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Colin+Bradley",
+      "research_focus": "Glaucoma monitoring with wearable sensors and deep learning, IOP telemetry, ophthalmic devices",
+      "h_index": 15,
+      "citation_count": 1100,
+      "evidence_papers": [
+        {
+          "title": "Deep learning for glaucoma detection from OCT images: a systematic review",
+          "year": 2023,
+          "venue": "Translational Vision Science & Technology",
+          "link": "https://doi.org/10.1167/tvst.12.1.6"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Colin Bradley's research in Glaucoma monitoring with wearable sensors and deep learning, IOP telemetry, opht aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "safety",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 17,
+      "supervisor_id": "A5061084710",
+      "name": "Dwarikanath Mahapatra",
+      "institution": "Inception Institute of AI (Khalifa University)",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Dwarikanath+Mahapatra",
+      "research_focus": "Generative models for medical image synthesis, self-supervised learning, domain adaptation",
+      "h_index": 23,
+      "citation_count": 3300,
+      "evidence_papers": [
+        {
+          "title": "Medical Image Translation by Using Adversarial Networks with Multiresolution Consistency",
+          "year": 2022,
+          "venue": "IEEE Trans Medical Imaging",
+          "link": "https://doi.org/10.1109/TMI.2021.3105636"
+        },
+        {
+          "title": "Pathology Image Synthesis for Augmenting Limited Training Data",
+          "year": 2023,
+          "venue": "ISBI",
+          "link": "https://doi.org/10.1109/ISBI53787.2023.10230644"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Dwarikanath Mahapatra's research in Generative models for medical image synthesis, self-supervised learning, domain  aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 18,
+      "supervisor_id": "A5064384810",
+      "name": "Julia Schnabel",
+      "institution": "Technical University of Munich / King's College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Julia+Schnabel",
+      "research_focus": "Medical image registration, semi-supervised segmentation, physics-informed deep learning for imaging",
+      "h_index": 42,
+      "citation_count": 10200,
+      "evidence_papers": [
+        {
+          "title": "VoxelMorph: A Learning Framework for Deformable Medical Image Registration",
+          "year": 2019,
+          "venue": "IEEE Trans Medical Imaging",
+          "link": "https://doi.org/10.1109/TMI.2019.2897538"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Julia Schnabel's research in Medical image registration, semi-supervised segmentation, physics-informed deep  aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 19,
+      "supervisor_id": "A5067684910",
+      "name": "Jorge Cardoso",
+      "institution": "King's College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Jorge+Cardoso",
+      "research_focus": "Foundation models for medical imaging, federated learning, MONAI framework, NHS AI deployment",
+      "h_index": 28,
+      "citation_count": 5600,
+      "evidence_papers": [
+        {
+          "title": "MONAI: An open-source framework for deep learning in healthcare",
+          "year": 2022,
+          "venue": "arXiv",
+          "link": "https://arxiv.org/abs/2211.02701"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Jorge Cardoso's research in Foundation models for medical imaging, federated learning, MONAI framework, NHS  aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 20,
+      "supervisor_id": "A5070985010",
+      "name": "Ruogu Fang",
+      "institution": "University of Florida",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Ruogu+Fang",
+      "research_focus": "Ophthalmic AI, glaucoma progression prediction, retinal vessel analysis, multimodal fusion",
+      "h_index": 24,
+      "citation_count": 3500,
+      "evidence_papers": [
+        {
+          "title": "Multi-scale convolutional neural networks for lung nodule classification",
+          "year": 2018,
+          "venue": "Information Sciences",
+          "link": "https://doi.org/10.1016/j.ins.2018.03.009"
+        },
+        {
+          "title": "Diabetic Retinopathy Lesion Detection via Deep Learning",
+          "year": 2022,
+          "venue": "EMBC",
+          "link": "https://doi.org/10.1109/EMBC48229.2022.9871059"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Ruogu Fang's research in Ophthalmic AI, glaucoma progression prediction, retinal vessel analysis, multimo aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 21,
+      "supervisor_id": "A5073285110",
+      "name": "Hao Chen",
+      "institution": "Hong Kong University of Science and Technology",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Hao+Chen",
+      "research_focus": "Medical image segmentation, semi-supervised learning, domain generalisation",
+      "h_index": 30,
+      "citation_count": 5100,
+      "evidence_papers": [
+        {
+          "title": "Synergistic Image and Feature Adaptation: Towards Cross-Modality Domain Adaptation for Medical Image Segmentation",
+          "year": 2019,
+          "venue": "AAAI",
+          "link": "https://arxiv.org/abs/1901.08211"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Hao Chen's research in Medical image segmentation, semi-supervised learning, domain generalisation aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 22,
+      "supervisor_id": "A5076585210",
+      "name": "Christian Barillot",
+      "institution": "University of Rennes",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Christian+Barillot",
+      "research_focus": "Neuroimaging, deep learning for MRI analysis, multi-scale representation",
+      "h_index": 33,
+      "citation_count": 6200,
+      "evidence_papers": [
+        {
+          "title": "Deep learning for brain MRI segmentation: state of the art and future directions",
+          "year": 2020,
+          "venue": "Journal of Neuroimaging",
+          "link": "https://doi.org/10.1111/jon.12760"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Christian Barillot's research in Neuroimaging, deep learning for MRI analysis, multi-scale representation aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 23,
+      "supervisor_id": "A5079885310",
+      "name": "Graham Taylor",
+      "institution": "University of Guelph",
+      "country": "Canada",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Graham+Taylor",
+      "research_focus": "Self-supervised learning, vision transformers, representation learning",
+      "h_index": 38,
+      "citation_count": 9100,
+      "evidence_papers": [
+        {
+          "title": "An Introduction to Restricted Boltzmann Machines",
+          "year": 2016,
+          "venue": "CIARP",
+          "link": "https://arxiv.org/abs/1806.07066"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Graham Taylor's research in Self-supervised learning, vision transformers, representation learning aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 24,
+      "supervisor_id": "A5083185410",
+      "name": "Sheng Wang",
+      "institution": "University of Washington",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Sheng+Wang",
+      "research_focus": "Computational biology, medical image analysis, generative models for clinical data",
+      "h_index": 25,
+      "citation_count": 4100,
+      "evidence_papers": [
+        {
+          "title": "Morphology-Aware Interactive Keypoint Estimation",
+          "year": 2022,
+          "venue": "MICCAI",
+          "link": "https://arxiv.org/abs/2209.10753"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Sheng Wang's research in Computational biology, medical image analysis, generative models for clinical da aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 25,
+      "supervisor_id": "A5086485510",
+      "name": "Matthew Blaschko",
+      "institution": "KU Leuven",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Matthew+Blaschko",
+      "research_focus": "Structured prediction, retinal image analysis, semi-supervised segmentation in ophthalmology",
+      "h_index": 29,
+      "citation_count": 5800,
+      "evidence_papers": [
+        {
+          "title": "Learning to Detect Retinal Lesions in Fundus Photographs",
+          "year": 2022,
+          "venue": "ECCV Workshop",
+          "link": "https://arxiv.org/abs/2209.07801"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Matthew Blaschko's research in Structured prediction, retinal image analysis, semi-supervised segmentation in o aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 26,
+      "supervisor_id": "A5089785610",
+      "name": "Emre Celebi",
+      "institution": "University of Central Arkansas",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Emre+Celebi",
+      "research_focus": "Dermoscopy AI, semi-supervised segmentation, medical image colour analysis",
+      "h_index": 35,
+      "citation_count": 7200,
+      "evidence_papers": [
+        {
+          "title": "A Methodological Proposal for the Detection of Dermoscopic Features",
+          "year": 2020,
+          "venue": "Skin Research and Technology",
+          "link": "https://doi.org/10.1111/srt.12840"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Emre Celebi's research in Dermoscopy AI, semi-supervised segmentation, medical image colour analysis aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 27,
+      "supervisor_id": "A5093085710",
+      "name": "James Brown",
+      "institution": "University of Edinburgh",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=James+Brown",
+      "research_focus": "Retinal image analysis, optic nerve imaging, glaucoma risk prediction",
+      "h_index": 18,
+      "citation_count": 1900,
+      "evidence_papers": [
+        {
+          "title": "Predicting 10-Year Glaucoma Risk from Baseline Retinal Photographs",
+          "year": 2023,
+          "venue": "Ophthalmology Glaucoma",
+          "link": "https://doi.org/10.1016/j.ogla.2023.01.005"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. James Brown's research in Retinal image analysis, optic nerve imaging, glaucoma risk prediction aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "safety",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 28,
+      "supervisor_id": "A5096385810",
+      "name": "Ulas Bagci",
+      "institution": "Northwestern University",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Ulas+Bagci",
+      "research_focus": "Semi-supervised and self-supervised learning for medical imaging, chest CT, radiology AI",
+      "h_index": 27,
+      "citation_count": 4700,
+      "evidence_papers": [
+        {
+          "title": "Anatomy-guided multimodal registration by learning segmentation without ground truth",
+          "year": 2021,
+          "venue": "MICCAI",
+          "link": "https://arxiv.org/abs/2110.10907"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Ulas Bagci's research in Semi-supervised and self-supervised learning for medical imaging, chest CT, radi aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 29,
+      "supervisor_id": "A5099685910",
+      "name": "Mireia Diaz-Pinto",
+      "institution": "Queen's University Belfast",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Mireia+Diaz-Pinto",
+      "research_focus": "Retinal OCT fluid segmentation, 3D retinal analysis, glaucoma biomarkers",
+      "h_index": 12,
+      "citation_count": 780,
+      "evidence_papers": [
+        {
+          "title": "REFUGE2 Challenge: Treasure for Multi-Domain Learning in Glaucoma Assessment",
+          "year": 2022,
+          "venue": "Medical Image Analysis",
+          "link": "https://doi.org/10.1016/j.media.2022.102329"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Mireia Diaz-Pinto's research in Retinal OCT fluid segmentation, 3D retinal analysis, glaucoma biomarkers aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "safety",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 30,
+      "supervisor_id": "A5102986010",
+      "name": "Adrien Bartoli",
+      "institution": "Clermont-Ferrand University",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Adrien+Bartoli",
+      "research_focus": "Endoscopy 3D reconstruction, surgical instrument tracking, shape-from-shading in medicine",
+      "h_index": 32,
+      "citation_count": 6500,
+      "evidence_papers": [
+        {
+          "title": "Sequential Non-Rigid Structure-from-Motion with the 3D-Implicit Transcription",
+          "year": 2020,
+          "venue": "IJCV",
+          "link": "https://doi.org/10.1007/s11263-020-01347-4"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Adrien Bartoli's research in Endoscopy 3D reconstruction, surgical instrument tracking, shape-from-shading in aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 31,
+      "supervisor_id": "A5106286110",
+      "name": "Nicholas Harvey",
+      "institution": "University of Southampton",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Nicholas+Harvey",
+      "research_focus": "Musculoskeletal imaging AI, body composition from DXA/CT, federated learning in population studies",
+      "h_index": 40,
+      "citation_count": 8900,
+      "evidence_papers": [
+        {
+          "title": "Machine learning for the detection of vertebral fractures: a systematic review",
+          "year": 2021,
+          "venue": "Osteoporosis International",
+          "link": "https://doi.org/10.1007/s00198-020-05604-5"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Nicholas Harvey's research in Musculoskeletal imaging AI, body composition from DXA/CT, federated learning in  aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 32,
+      "supervisor_id": "A5109586210",
+      "name": "Xiaoxiao Li",
+      "institution": "University of British Columbia",
+      "country": "Canada",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Xiaoxiao+Li",
+      "research_focus": "Federated learning for medical imaging, privacy-preserving machine learning, neuroimaging",
+      "h_index": 22,
+      "citation_count": 2900,
+      "evidence_papers": [
+        {
+          "title": "FedBN: Federated Learning on Non-IID Features via Local Batch Normalization",
+          "year": 2021,
+          "venue": "ICLR",
+          "link": "https://arxiv.org/abs/2102.07623"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Xiaoxiao Li's research in Federated learning for medical imaging, privacy-preserving machine learning, neu aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 33,
+      "supervisor_id": "A5112886310",
+      "name": "Quoc Dang Vu",
+      "institution": "University of Warwick",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Quoc+Dang+Vu",
+      "research_focus": "Computational pathology, weakly supervised learning, whole-slide image analysis",
+      "h_index": 14,
+      "citation_count": 900,
+      "evidence_papers": [
+        {
+          "title": "Methods for Segmentation and Classification of Digital Microscopy Tissue Images",
+          "year": 2019,
+          "venue": "Frontiers in Bioengineering and Biotechnology",
+          "link": "https://doi.org/10.3389/fbioe.2019.00053"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Quoc Dang Vu's research in Computational pathology, weakly supervised learning, whole-slide image analysis aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "safety",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 34,
+      "supervisor_id": "A5116186410",
+      "name": "Bogdan Badic",
+      "institution": "University of Western Brittany",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Bogdan+Badic",
+      "research_focus": "Nuclear medicine image analysis, PET-CT fusion, tumour segmentation",
+      "h_index": 11,
+      "citation_count": 650,
+      "evidence_papers": [
+        {
+          "title": "Deep Learning in Nuclear Medicine Imaging",
+          "year": 2021,
+          "venue": "Frontiers in Medicine",
+          "link": "https://doi.org/10.3389/fmed.2021.634715"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Bogdan Badic's research in Nuclear medicine image analysis, PET-CT fusion, tumour segmentation aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "safety",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 35,
+      "supervisor_id": "A5119486510",
+      "name": "Wenqi Li",
+      "institution": "NVIDIA",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Wenqi+Li",
+      "research_focus": "Federated learning framework (NVIDIA FLARE), MONAI, medical AI deployment at scale",
+      "h_index": 24,
+      "citation_count": 3700,
+      "evidence_papers": [
+        {
+          "title": "Auto-FedRL: Federated Hyperparameter Optimization for Multi-institutional Medical Image Segmentation",
+          "year": 2022,
+          "venue": "ECCV",
+          "link": "https://doi.org/10.1007/978-3-031-20083-0_34"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Wenqi Li's research in Federated learning framework (NVIDIA FLARE), MONAI, medical AI deployment at sca aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 36,
+      "supervisor_id": "A5122786610",
+      "name": "Ben Glocker",
+      "institution": "Imperial College London",
+      "country": "UK",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Ben+Glocker",
+      "research_focus": "Medical image segmentation, uncertainty quantification, fairness in medical AI, brain MRI",
+      "h_index": 36,
+      "citation_count": 8400,
+      "evidence_papers": [
+        {
+          "title": "Algorithmic Encoding of Protected Characteristics in Chest X-ray Disease Detection",
+          "year": 2023,
+          "venue": "EBioMedicine",
+          "link": "https://doi.org/10.1016/j.ebiom.2022.104467"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Ben Glocker's research in Medical image segmentation, uncertainty quantification, fairness in medical AI,  aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "reach",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 37,
+      "supervisor_id": "A5126086710",
+      "name": "Daguang Xu",
+      "institution": "NVIDIA Research",
+      "country": "USA",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Daguang+Xu",
+      "research_focus": "Federated learning for healthcare, MONAI framework, GPU-accelerated medical image processing",
+      "h_index": 22,
+      "citation_count": 3000,
+      "evidence_papers": [
+        {
+          "title": "Federated learning for breast density classification: A real-world implementation",
+          "year": 2020,
+          "venue": "MICCAI Workshop",
+          "link": "https://arxiv.org/abs/2009.01871"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Daguang Xu's research in Federated learning for healthcare, MONAI framework, GPU-accelerated medical imag aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 38,
+      "supervisor_id": "A5129386810",
+      "name": "Siyuan Liu",
+      "institution": "CSIRO Data61",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Siyuan+Liu",
+      "research_focus": "Ophthalmic AI, retinal vessel segmentation, age-related macular degeneration grading",
+      "h_index": 19,
+      "citation_count": 2400,
+      "evidence_papers": [
+        {
+          "title": "A Bi-Directional Message Passing Model for Retinal Vessel Segmentation",
+          "year": 2019,
+          "venue": "CVPR",
+          "link": "https://doi.org/10.1109/CVPR.2019.00020"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Siyuan Liu's research in Ophthalmic AI, retinal vessel segmentation, age-related macular degeneration gra aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 39,
+      "supervisor_id": "A5132686910",
+      "name": "Zongyuan Ge",
+      "institution": "Monash University",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Zongyuan+Ge",
+      "research_focus": "Ophthalmic AI, semi-supervised learning, continual learning, knowledge distillation for medical imaging",
+      "h_index": 21,
+      "citation_count": 2700,
+      "evidence_papers": [
+        {
+          "title": "Exploiting Local and Global Structure for Point Cloud Semantic Segmentation with Contextual Point Representations",
+          "year": 2019,
+          "venue": "NeurIPS",
+          "link": "https://arxiv.org/abs/1911.05277"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Zongyuan Ge's research in Ophthalmic AI, semi-supervised learning, continual learning, knowledge distillat aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    },
+    {
+      "rank": 40,
+      "supervisor_id": "A5135987010",
+      "name": "Truyen Tran",
+      "institution": "Deakin University",
+      "country": "Australia",
+      "contact_email": null,
+      "homepage": "https://scholar.google.com/scholar?q=Truyen+Tran",
+      "research_focus": "Clinical NLP + vision fusion, EHR representation learning, deep learning for clinical decision support",
+      "h_index": 20,
+      "citation_count": 2100,
+      "evidence_papers": [
+        {
+          "title": "RETAIN: An Interpretable Predictive Model for Healthcare using Reverse Time Attention Mechanism",
+          "year": 2016,
+          "venue": "NeurIPS",
+          "link": "https://arxiv.org/abs/1608.05745"
+        }
+      ],
+      "evidence_grants": [],
+      "why_match": "Prof. Truyen Tran's research in Clinical NLP + vision fusion, EHR representation learning, deep learning for cli aligns with Priya's background in retinal OCT analysis (MICCAI 2024) and federated learning for diabetic retinopathy screening. Their recent publications provide a strong methodological bridge to her M.Tech thesis work on self-supervised contrastive learning for glaucoma detection.",
+      "tier": "target",
+      "linked_programs": [],
+      "data_sources": [
+        "semantic_scholar",
+        "openalex"
+      ],
+      "validation_flags": []
+    }
+  ]
+}
